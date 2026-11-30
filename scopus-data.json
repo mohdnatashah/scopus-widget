@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T19:54:33.673Z",
+  "generatedAt": "2026-11-30T06:06:34.115Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 14,
-    "citationCount": 630,
+    "citationCount": 632,
     "documentCount": 71
   },
   "publications": [
@@ -60,7 +60,7 @@
       "title": "Temperature-dependent properties of Cu-doped ZnTe thin films deposited on ultra-thin glass substrates via RF magnetron sputtering",
       "venue": "Journal of Science Advanced Materials and Devices",
       "date": "2025-03-01",
-      "citedBy": 1,
+      "citedBy": 2,
       "doi": "10.1016/j.jsamd.2024.100836"
     },
     {
@@ -123,7 +123,7 @@
       "title": "Copper doping effect in the back surface field layer of CdTe thin film solar cells",
       "venue": "Alexandria Engineering Journal",
       "date": "2024-02-01",
-      "citedBy": 17,
+      "citedBy": 18,
       "doi": "10.1016/j.aej.2024.01.020"
     },
     {
