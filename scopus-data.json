@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T14:26:29.287Z",
+  "generatedAt": "2026-12-04T12:55:03.245Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 14,
-    "citationCount": 632,
+    "citationCount": 633,
     "documentCount": 71
   },
   "publications": [
@@ -431,7 +431,7 @@
       "title": "Design and optimization of magnetic resonance coupling by using relay effect",
       "venue": "2016 10th European Conference on Antennas and Propagation Eucap 2016",
       "date": "2016-05-31",
-      "citedBy": 1,
+      "citedBy": 2,
       "doi": "10.1109/EuCAP.2016.7481802"
     },
     {
