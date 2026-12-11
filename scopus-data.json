@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T02:22:17.582Z",
+  "generatedAt": "2026-12-11T05:15:36.654Z",
   "authorId": "57226822517",
   "summary": {
-    "hIndex": 14,
-    "citationCount": 637,
+    "hIndex": 15,
+    "citationCount": 639,
     "documentCount": 71
   },
   "publications": [
@@ -172,7 +172,7 @@
       "title": "Controlling the Layer Thickness of Zinc Oxide Photoanode and the Dye-Soaking Time for an Optimal-Efficiency Dye-Sensitized Solar Cell",
       "venue": "Coatings",
       "date": "2023-01-01",
-      "citedBy": 14,
+      "citedBy": 15,
       "doi": "10.3390/coatings13010020"
     },
     {
@@ -347,7 +347,7 @@
       "title": "Design of RF to DC conversion circuit for energy harvesting in CMOS 0.13-μm technology",
       "venue": "Aip Conference Proceedings",
       "date": "2018-12-06",
-      "citedBy": 10,
+      "citedBy": 11,
       "doi": "10.1063/1.5080902"
     },
     {
