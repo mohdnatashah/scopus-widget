@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T05:04:12.787Z",
+  "generatedAt": "2026-12-13T03:54:37.338Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 15,
-    "citationCount": 639,
+    "citationCount": 643,
     "documentCount": 71
   },
   "publications": [
@@ -46,14 +46,14 @@
       "title": "Experimental investigation and predictive modelling of CO2 laser processing of wood-plastic composites (WPCs)",
       "venue": "Results in Engineering",
       "date": "2025-09-01",
-      "citedBy": 2,
+      "citedBy": 3,
       "doi": "10.1016/j.rineng.2025.106708"
     },
     {
       "title": "Optimization and Validation of CO2 Laser-Machining Parameters for Wood–Plastic Composites (WPCs)",
       "venue": "Polymers",
       "date": "2025-08-01",
-      "citedBy": 5,
+      "citedBy": 6,
       "doi": "10.3390/polym17162216"
     },
     {
@@ -67,7 +67,7 @@
       "title": "The Influence of Laser Cutting Parameters on the Heat-Affected Zone in Fast-Growing Malaysian Wood Species",
       "venue": "Journal of Manufacturing and Materials Processing",
       "date": "2025-02-01",
-      "citedBy": 5,
+      "citedBy": 6,
       "doi": "10.3390/jmmp9020054"
     },
     {
@@ -88,7 +88,7 @@
       "title": "Ground Coffee Waste-Derived Activated Carbon: A Sustainable Adsorbent and Photocatalyst for Effective Methylene Blue Dye Degradation",
       "venue": "International Journal of Nanoelectronics and Materials",
       "date": "2024-12-01",
-      "citedBy": 1,
+      "citedBy": 2,
       "doi": "10.58915/ijneam.v17iDecember.1612"
     },
     {
