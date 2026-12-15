@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T03:12:51.338Z",
+  "generatedAt": "2026-12-15T09:27:23.262Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 15,
-    "citationCount": 643,
+    "citationCount": 644,
     "documentCount": 71
   },
   "publications": [
@@ -165,7 +165,7 @@
       "title": "Recent Advances in Synthesis of Graphite from Agricultural Bio-Waste Material: A Review",
       "venue": "Materials",
       "date": "2023-05-01",
-      "citedBy": 70,
+      "citedBy": 71,
       "doi": "10.3390/ma16093601"
     },
     {
