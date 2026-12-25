@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T18:16:52.938Z",
+  "generatedAt": "2026-12-25T04:37:04.482Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 15,
-    "citationCount": 647,
+    "citationCount": 650,
     "documentCount": 71
   },
   "publications": [
@@ -116,7 +116,7 @@
       "title": "First-principles investigation on the impact of copper concentration on zinc telluride as the back contact for cadmium telluride solar cells",
       "venue": "Applied Physics A Materials Science and Processing",
       "date": "2024-02-01",
-      "citedBy": 4,
+      "citedBy": 5,
       "doi": "10.1007/s00339-024-07286-0"
     },
     {
@@ -207,7 +207,7 @@
       "title": "Comparative analysis on virtual private network in the internet of things gateways",
       "venue": "Indonesian Journal of Electrical Engineering and Computer Science",
       "date": "2022-10-01",
-      "citedBy": 7,
+      "citedBy": 8,
       "doi": "10.11591/ijeecs.v28.i1.pp488-497"
     },
     {
@@ -347,7 +347,7 @@
       "title": "Design of RF to DC conversion circuit for energy harvesting in CMOS 0.13-μm technology",
       "venue": "Aip Conference Proceedings",
       "date": "2018-12-06",
-      "citedBy": 11,
+      "citedBy": 12,
       "doi": "10.1063/1.5080902"
     },
     {
