@@ -1,12 +1,19 @@
 {
-  "generatedAt": "2027-01-01T19:26:00.565Z",
+  "generatedAt": "2027-01-02T04:49:39.977Z",
   "authorId": "57226822517",
   "summary": {
     "hIndex": 15,
-    "citationCount": 650,
-    "documentCount": 71
+    "citationCount": 653,
+    "documentCount": 72
   },
   "publications": [
+    {
+      "title": "Numerical Simulation and Performance Evaluation of 2T, 3T, and 4T InGaP/Si Tandem Solar Cells using SCAPS-1D",
+      "venue": "Journal of Physics Conference Series",
+      "date": "2026-12-01",
+      "citedBy": 0,
+      "doi": "10.1088/1742-6596/3367/1/012001"
+    },
     {
       "title": "Enhancing Electron Transport in Silicon Self-Switching Devices: A Study on Triangular Barrier-Induced Ballistic Effects",
       "venue": "International Journal of Nanoelectronics and Materials",
@@ -165,7 +172,7 @@
       "title": "Recent Advances in Synthesis of Graphite from Agricultural Bio-Waste Material: A Review",
       "venue": "Materials",
       "date": "2023-05-01",
-      "citedBy": 71,
+      "citedBy": 72,
       "doi": "10.3390/ma16093601"
     },
     {
@@ -291,7 +298,7 @@
       "title": "Failure mode and effects analysis (FMEA) of furniture production: A case study in Kelantan state, Malaysia",
       "venue": "Aip Conference Proceedings",
       "date": "2021-05-03",
-      "citedBy": 1,
+      "citedBy": 2,
       "doi": "10.1063/5.0044245"
     },
     {
@@ -305,7 +312,7 @@
       "title": "Augmentation of the delamination factor in drilling of carbon fibre-reinforced polymer composites (CFRP)",
       "venue": "Polymers",
       "date": "2020-11-01",
-      "citedBy": 31,
+      "citedBy": 32,
       "doi": "10.3390/polym12112461"
     },
     {
